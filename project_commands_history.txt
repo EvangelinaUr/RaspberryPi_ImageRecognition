@@ -1,0 +1,75 @@
+curl -fsSL https://ollama.com/install.sh | sh
+ollama run phi3:mini
+sudo apt install docker.io
+sudo docker run -d -p 3000:8080 -v ollama:/root/.ollama -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:ollama
+ollama run tinyllama:latest
+curl -fsSL https://ollama.com/install.sh | sh
+ollama list
+~/ .ollama/models
+ollama list
+ollama list
+~/ .ollama/models
+ollama list
+ollama serve
+ollama pull phi3
+[200~docker run -d -p 3000:3000 --add-host=host.docker.internal:host-gateway -v /home/evangelinau/.ollama:/root/.ollama open-webui/open-webui:main
+docker run -d -p 3000:3000 --add-host=host.docker.internal:host-gateway -v /home/evangelinau/.ollama:/root/.ollama open-webui/open-webui:main
+sudo docker run -d -p 3000:3000 --add-host=host.docker.internal:host-gateway -v /home/evangelinau/.ollama:/root/.ollama open-webui/open-webui:main
+sudo usermod -aG docker $USER
+docker run -d -p 3000:3000 --add-host=host.docker.internal:host-gateway -v /home/evangelinau/.ollama:/root/.ollama open-webui/open-webui:main
+[200~ sudo systemctl start docker
+~ sudo systemctl start docker
+sudo service docker start
+sudo docker run -d -p 3000:3000 --add-host=host.docker.internal:host-gateway -v /home/evangelinau/.ollama:/root/.ollama openwebui/open-webui:main
+docker run -d -p 3000:3000 --add-host=host.docker.internal:host-gateway -v /home/evangelinau/.ollama:/root/.ollama openwebui/open-webui:main
+docker --version
+sudo service docker start
+sudo docker info
+sudo docker pull openwebui/open-webui:latest
+[200~sudo docker run -d -p 3000:3000 --add-host=host.docker.internal:host-gateway -v /home/evangelinau/.ollama:/root/.ollama openwebui/open-webui:latest~
+sudo docker run -d -p 3000:3000 --add-host=host.docker.internal:host-gateway -v /home/evangelinau/.ollama:/root/.ollama openwebui/open-webui:latest
+sudo docker ps
+sudo docker run -d -p 3000:3000 -v /home/evangelinau/.ollama:/root/.ollama open-webui/ollama
+sudo docker ps
+sudo docker stop 0013917b91bf
+sudo docker run -d -p 3000:3000 -v /home/evangelinau/.ollama:/root/.ollama open-webui/ollama
+sudo docker rm 0013917b91bf
+sudo docker stop 0013917b91bf
+sudo docker run -d -p 3000:3000 -v /home/evangelinau/.ollama:/root/.ollama ghcr.io/open-webui/ollama
+sudo docker ps
+sudo docker images
+sudo docker run -d -p 3000:3000 -v /home/evangelinau/.ollama:/root/.ollama ghcr.io/open-webui/ollama
+sudo docker images
+sudo docker run -d -p 3000:3000 -v /home/evangelinau/.ollama:/root/.ollama 70dd7ab703d3
+sudo docker run -d -p 3000:3000 -v /home/evangelinau/.ollama:/root/.ollama ghcr.io/open-webui/open-webui:ollama
+sudo docker ps
+sudo docker run -d -p 3000:3000 -v /home/evangelinau/.ollama:/root/.ollama ghcr.io/open-webui/open-webui:ollama
+sudo docker ps
+sudo docker logs e24bbe03d79e
+sudo rm -rf /home/evangelinau/.ollama/*
+sudo docker run -d -p 3000:3000 -v /home/evangelinau/.ollama:/root/.ollama ghcr.io/open-webui/open-webui:ollama
+sudo rm -rf /home/evangelinau/.ollama/*
+cd ~/open-webui
+git clone https://github.com/open-webui/open-webui.git
+git clone https://github.com/open-webui/open-webui.git cd open-webui
+cd open-webui
+ollama serve
+ollama serve
+ollama serve
+sudo systemctl stop ollama
+ollama serve
+docker ps
+sudo killall ollama
+ollama serve
+open-webui
+ollama list
+ollama serve
+cd ~/open-webui
+sudo docker stop $(docker ps -a -q)
+sudo docker system prune -a
+sudo docker ps -a
+sudo docker volume ls
+sudo docker run -d -p 3000:8080 -v ollama:/root/.ollama -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:ollama
+ollama run llava
+cd open-webui ls
+cd open-webui
